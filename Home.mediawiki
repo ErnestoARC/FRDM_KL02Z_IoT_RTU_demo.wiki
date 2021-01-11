@@ -1,0 +1,4 @@
+Welcome to the FRDM_KL02Z_IoT_RTU_demo wiki!
+
+This project has the unique objective of being an example of programming and development of IoT applications with the FRDM-KL02Z card manufactured by NXP.
+
